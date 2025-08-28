@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../src/todo.css">
+</head>
+<body>
+    <header class="header bg-primary text-center text-white p-2">
+        <h1><span class="bi bi-card-checklist"></span> To_Do List </h1>
+    </header>
+    <div class="container row">
+        <div class="col-3"></div>
+        <div class="col-8 m-4" style="box-shadow:1px 1px 10px black" id="x">
+            <div class="m-3" >  
+                <form>
+                    <label class="h3">To_Do list:</label>
+                    <div class="input-group">
+                        <input type="text" id="entry" class="form-control" placeholder="todo_title" >
+                        <!-- <span class="input-group-text">@gmail</span> -->
+                         <!-- <button class="btn btn-primary mt-3 move" id="add" onclick="addfun()">Add task</button> -->
+                    <button class="btn btn-primary move" id="add" onclick="addfun()">Add task</button>                 
+                    </div>
+                    <!-- <div class="container m-3">
+                        <button class="btn btn-danger">It's have to be done</button>
+                     <button class="btn btn-warning">It's have to be done</button>
+                      <button class="btn btn-success">It's have to be done</button>
+                    </div> -->
+                </form>
+                <ol class="list-group mt-3" id="par">
+                   
+                    
+                </ol>
+            </div>
+            
+        </div>
+     
+    </div>
+    <script src="../src/todo.js"></script>
+</body>
+</html>

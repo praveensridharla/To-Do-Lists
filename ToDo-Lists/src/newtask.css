@@ -1,0 +1,13 @@
+.contents{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 10px black;
+    width:50%;
+    margin:auto;;
+
+}
+body{
+    background-color:#a2caf2;
+}
+
